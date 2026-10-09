@@ -1,3 +1,13 @@
+> **Wiki synchronization record**
+>
+> Latest `main` commit checked for this sync: [`0a86f8644a719fa7a3c855c21f10372a4cd429e0`](https://github.com/MCLifeLeader/ePortfolio/commit/0a86f8644a719fa7a3c855c21f10372a4cd429e0).
+>
+> Rendered website source: [`4f591caf2c4fd6b35ba5e2779821926b2a0e9f4e`](https://github.com/MCLifeLeader/ePortfolio/commit/4f591caf2c4fd6b35ba5e2779821926b2a0e9f4e).
+>
+> Wiki portrait: `fbMichael_B_Carey.jpg`.
+>
+> The main reference records the last sync check; the rendered source identifies the content copied here.
+
 <a name="main-content"></a>
 
 
