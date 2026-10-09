@@ -16,7 +16,7 @@ This project section will cover details around multiple projects that I either d
 independently or collectively as a part of the development and delivery team at Academy Mortgage
 or for my own purposes related to my personal business activities.
 
-[Academy Message Bus API](https://github.com/MCLifeLeader/ePortfolio/wiki/Projects-AzureServices#message-bus) · [Amy Email API](https://github.com/MCLifeLeader/ePortfolio/wiki/Projects-AzureServices#email-automation) · [Encompass (Dev Connect) Sync Service](https://github.com/MCLifeLeader/ePortfolio/wiki/Projects-AzureServices#loan-data-sync)
+[Academy Message Bus API](https://github.com/MCLifeLeader/ePortfolio/wiki/Projects-AzureServices#user-content-message-bus) · [Amy Email API](https://github.com/MCLifeLeader/ePortfolio/wiki/Projects-AzureServices#user-content-email-automation) · [Encompass (Dev Connect) Sync Service](https://github.com/MCLifeLeader/ePortfolio/wiki/Projects-AzureServices#user-content-loan-data-sync)
 
 <a name="message-bus"></a>
 

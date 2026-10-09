@@ -9,12 +9,12 @@ Coursework case study
 
 On this page
 
-- [Course structure and contributors](https://github.com/MCLifeLeader/ePortfolio/wiki/College-Cs364#contributors)
-- [Project management](https://github.com/MCLifeLeader/ePortfolio/wiki/College-Cs364#project-management)
-- [SRS Project](https://github.com/MCLifeLeader/ePortfolio/wiki/College-Cs364#requirements)
-- [SDD Project](https://github.com/MCLifeLeader/ePortfolio/wiki/College-Cs364#design)
-- [ECR Request](https://github.com/MCLifeLeader/ePortfolio/wiki/College-Cs364#change-request)
-- [Project repository](https://github.com/MCLifeLeader/ePortfolio/wiki/College-Cs364#repository)
+- [Course structure and contributors](https://github.com/MCLifeLeader/ePortfolio/wiki/College-Cs364#user-content-contributors)
+- [Project management](https://github.com/MCLifeLeader/ePortfolio/wiki/College-Cs364#user-content-project-management)
+- [SRS Project](https://github.com/MCLifeLeader/ePortfolio/wiki/College-Cs364#user-content-requirements)
+- [SDD Project](https://github.com/MCLifeLeader/ePortfolio/wiki/College-Cs364#user-content-design)
+- [ECR Request](https://github.com/MCLifeLeader/ePortfolio/wiki/College-Cs364#user-content-change-request)
+- [Project repository](https://github.com/MCLifeLeader/ePortfolio/wiki/College-Cs364#user-content-repository)
 
 [Back to coursework](https://github.com/MCLifeLeader/ePortfolio/wiki/College)
 

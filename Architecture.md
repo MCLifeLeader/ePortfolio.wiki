@@ -11,10 +11,10 @@ I use architecture to guide product delivery: clear system boundaries, practical
 
 
 
-- [Priorities](https://github.com/MCLifeLeader/ePortfolio/wiki/Architecture#priorities)
-- [Domain integrity](https://github.com/MCLifeLeader/ePortfolio/wiki/Architecture#domain-integrity)
-- [Modernization](https://github.com/MCLifeLeader/ePortfolio/wiki/Architecture#modernization)
-- [Governance](https://github.com/MCLifeLeader/ePortfolio/wiki/Architecture#autonomy)
+- [Priorities](https://github.com/MCLifeLeader/ePortfolio/wiki/Architecture#user-content-priorities)
+- [Domain integrity](https://github.com/MCLifeLeader/ePortfolio/wiki/Architecture#user-content-domain-integrity)
+- [Modernization](https://github.com/MCLifeLeader/ePortfolio/wiki/Architecture#user-content-modernization)
+- [Governance](https://github.com/MCLifeLeader/ePortfolio/wiki/Architecture#user-content-autonomy)
 
 <a name="priorities"></a>
 

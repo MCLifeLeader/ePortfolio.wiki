@@ -11,11 +11,11 @@ Reusable automation architecture, practical test design, and reliable evidence f
 
 ## On this page
 
-- [Reusable QA Platform](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-QA#reusable-qa-platform)
-- [Test Case Development](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-QA#test-case-development)
-- [Filing Defects / Bugs](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-QA#filing-defects-bugs)
-- [Manual and Automated Testing](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-QA#manual-and-automated-testing)
-- [Selenium WebDriver](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-QA#selenium-webdriver)
+- [Reusable QA Platform](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-QA#user-content-reusable-qa-platform)
+- [Test Case Development](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-QA#user-content-test-case-development)
+- [Filing Defects / Bugs](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-QA#user-content-filing-defects-bugs)
+- [Manual and Automated Testing](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-QA#user-content-manual-and-automated-testing)
+- [Selenium WebDriver](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-QA#user-content-selenium-webdriver)
 
 <a name="reusable-qa-platform"></a>
 
@@ -30,7 +30,7 @@ I was the primary developer of a reusable .NET QA automation framework, carrying
 - Isolated validation environments coordinate resource ownership, dynamic endpoints, HTTP mocks, and OAuth/OIDC test flows.
 - Workflow specifications, application discovery, and test traceability support AI-assisted authoring while keeping AI services outside test execution.
 
-The framework delivers reusable packages for .NET 8, 9, and 10, NUnit-based fixtures, and a dedicated browser execution tool. [Read the quality engineering accomplishments](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#quality-engineering) and · [the container architecture practices](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Containers).
+The framework delivers reusable packages for .NET 8, 9, and 10, NUnit-based fixtures, and a dedicated browser execution tool. [Read the quality engineering accomplishments](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#user-content-quality-engineering) and · [the container architecture practices](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Containers).
 
 <a name="test-case-development"></a>
 

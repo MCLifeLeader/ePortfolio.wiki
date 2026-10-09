@@ -9,8 +9,8 @@ Coursework case study
 
 On this page
 
-- [CIT 261 Personal Project 2017](https://github.com/MCLifeLeader/ePortfolio/wiki/College-Cit261#personal-project)
-- [CIT 261 Team Project](https://github.com/MCLifeLeader/ePortfolio/wiki/College-Cit261#team-project)
+- [CIT 261 Personal Project 2017](https://github.com/MCLifeLeader/ePortfolio/wiki/College-Cit261#user-content-personal-project)
+- [CIT 261 Team Project](https://github.com/MCLifeLeader/ePortfolio/wiki/College-Cit261#user-content-team-project)
 
 [Back to coursework](https://github.com/MCLifeLeader/ePortfolio/wiki/College)
 

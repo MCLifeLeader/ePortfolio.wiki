@@ -9,12 +9,12 @@ Engineering & Technology
 
 ## On this page
 
-- [Architecture and Product Delivery](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Technologies#architecture-and-product-delivery)
-- [Current Technical Profile](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Technologies#current-technical-profile)
-- [Recent Public Work](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Technologies#recent-public-work)
-- [Broader Language Foundation](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Technologies#broader-language-foundation)
-- [Career Alignment](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Technologies#career-alignment)
-- [Skill Detail Pages](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Technologies#skill-detail-pages)
+- [Architecture and Product Delivery](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Technologies#user-content-architecture-and-product-delivery)
+- [Current Technical Profile](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Technologies#user-content-current-technical-profile)
+- [Recent Public Work](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Technologies#user-content-recent-public-work)
+- [Broader Language Foundation](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Technologies#user-content-broader-language-foundation)
+- [Career Alignment](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Technologies#user-content-career-alignment)
+- [Skill Detail Pages](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Technologies#user-content-skill-detail-pages)
 
 <a name="architecture-and-product-delivery"></a>
 

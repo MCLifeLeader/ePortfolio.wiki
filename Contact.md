@@ -27,7 +27,7 @@ Repositories and hands-on engineering work.
 
 - [Architecture & Governance](https://github.com/MCLifeLeader/ePortfolio/wiki/Architecture)
 - [Work history](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-WorkHistory)
-- [More connections](https://github.com/MCLifeLeader/ePortfolio/wiki/AboutMe#connections)
+- [More connections](https://github.com/MCLifeLeader/ePortfolio/wiki/AboutMe#user-content-connections)
 
 ---
 

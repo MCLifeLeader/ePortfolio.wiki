@@ -14,7 +14,7 @@ Historical project description: plans, status, and technology references below r
 
 [All projects](https://github.com/MCLifeLeader/ePortfolio/wiki/Projects) · [Public repositories](https://github.com/MCLifeLeader/ePortfolio/wiki/Git)
 
-[MLMLinkup Project 2016](https://github.com/MCLifeLeader/ePortfolio/wiki/Projects-MlmLinkup#section-1) · [MLMLinkup Project 2019](https://github.com/MCLifeLeader/ePortfolio/wiki/Projects-MlmLinkup#section-2)
+[MLMLinkup Project 2016](https://github.com/MCLifeLeader/ePortfolio/wiki/Projects-MlmLinkup#user-content-section-1) · [MLMLinkup Project 2019](https://github.com/MCLifeLeader/ePortfolio/wiki/Projects-MlmLinkup#user-content-section-2)
 
 <a name="section-1"></a>
 

@@ -9,11 +9,11 @@ Engineering & Technology
 
 ## On this page
 
-- [Full-Stack Production Web Applications](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Web#production-full-stack-web)
-- [Frontend Architecture and Quality](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Web#frontend-architecture-and-quality)
-- [ASP.NET Web Development](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Web#asp-net-web-development)
-- [Modern Web Direction](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Web#modern-web-direction)
-- [Foundational Web Skills](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Web#foundational-web-skills)
+- [Full-Stack Production Web Applications](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Web#user-content-production-full-stack-web)
+- [Frontend Architecture and Quality](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Web#user-content-frontend-architecture-and-quality)
+- [ASP.NET Web Development](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Web#user-content-asp-net-web-development)
+- [Modern Web Direction](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Web#user-content-modern-web-direction)
+- [Foundational Web Skills](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Web#user-content-foundational-web-skills)
 
 <a name="production-full-stack-web"></a>
 
@@ -25,7 +25,7 @@ I have delivered full-stack production applications using the shared application
 
 My shared full-stack starter combines a .NET 10 API, a Next.js frontend, reusable .NET libraries, Aspire orchestration, QA automation, and delivery templates. I also built a focused public marketing-site foundation that keeps its application boundary deliberately small and introduces additional infrastructure only when requirements justify it.
 
-[Read about the shared application foundations](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#shared-application-templates).
+[Read about the shared application foundations](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#user-content-shared-application-templates).
 
 <a name="frontend-architecture-and-quality"></a>
 
@@ -39,7 +39,7 @@ Token-based light and dark themes and localization provide a reusable presentati
 
 My developer toolbox supports repeatable local work with Dev Containers, containerized services, cross-platform setup scripts, and portable AI engineering guidance. Runtime-only, non-root container packaging and delivery templates accompany the application foundations.
 
-[Explore the marketing-site foundation](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#marketing-website-foundation) and · [developer enablement](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#developer-enablement).
+[Explore the marketing-site foundation](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#user-content-marketing-website-foundation) and · [developer enablement](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#user-content-developer-enablement).
 
 <a name="asp-net-web-development"></a>
 

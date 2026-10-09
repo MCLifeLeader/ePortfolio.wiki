@@ -11,10 +11,10 @@ Connecting applications, services, data, and identity to support reliable produc
 
 ## On this page
 
-- [Systems and API Integration](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-SystemsIntegration#system-integrations)
-- [Identity](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-SystemsIntegration#identity)
-- [Student Information Systems](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-SystemsIntegration#student-systems)
-- [Integration Boundaries](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-SystemsIntegration#integration-boundaries)
+- [Systems and API Integration](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-SystemsIntegration#user-content-system-integrations)
+- [Identity](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-SystemsIntegration#user-content-identity)
+- [Student Information Systems](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-SystemsIntegration#user-content-student-systems)
+- [Integration Boundaries](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-SystemsIntegration#user-content-integration-boundaries)
 
 <a name="system-integrations"></a>
 
@@ -58,7 +58,7 @@ As an ICS (Information Communication Services) employee of The Church of Jesus C
 
 My application starters demonstrate defensive API boundaries through same-origin proxying, payload validation, upstream restrictions, header filtering, payload limits, timeouts, safe errors, and trace correlation. My QA framework adds reusable API clients, schema validation, and diagnostic capture.
 
-[API engineering](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-WebApi) · · [Data integration](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Database) · · [Delivered integrations](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#software-delivery)
+[API engineering](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-WebApi) · · [Data integration](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Database) · · [Delivered integrations](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#user-content-software-delivery)
 
 ## Skills and technologies
 

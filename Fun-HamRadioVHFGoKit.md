@@ -11,10 +11,10 @@ Under Development, I'll have more details soon!
 
 
 
-- [Introduction](https://github.com/MCLifeLeader/ePortfolio/wiki/Fun-HamRadioVHFGoKit#kit-introduction)
-- [Images](https://github.com/MCLifeLeader/ePortfolio/wiki/Fun-HamRadioVHFGoKit#AllRadioParts)
-- [Parts list](https://github.com/MCLifeLeader/ePortfolio/wiki/Fun-HamRadioVHFGoKit#parts-list)
-- [Build out instructions](https://github.com/MCLifeLeader/ePortfolio/wiki/Fun-HamRadioVHFGoKit#build-instructions)
+- [Introduction](https://github.com/MCLifeLeader/ePortfolio/wiki/Fun-HamRadioVHFGoKit#user-content-kit-introduction)
+- [Images](https://github.com/MCLifeLeader/ePortfolio/wiki/Fun-HamRadioVHFGoKit#user-content-allradioparts)
+- [Parts list](https://github.com/MCLifeLeader/ePortfolio/wiki/Fun-HamRadioVHFGoKit#user-content-parts-list)
+- [Build out instructions](https://github.com/MCLifeLeader/ePortfolio/wiki/Fun-HamRadioVHFGoKit#user-content-build-instructions)
 
 <a name="kit-introduction"></a>
 

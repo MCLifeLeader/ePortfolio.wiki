@@ -11,15 +11,15 @@ Portfolio architecture and engineering leadership grounded in software developme
 
 On this page
 
-- [Church of Jesus Christ of Latter-day Saints](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-WorkHistory#LDSChurch03)
-- [Academy Mortgage Corporation](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-WorkHistory#AcademyMortgage)
-- [A-Game Empowerment](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-WorkHistory#AGameEmpowerment)
-- [Church of Jesus Christ of Latter-day Saints - Translation Services](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-WorkHistory#LDSChurch02)
-- [SwipeClock](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-WorkHistory#SwipeClock)
-- [Church of Jesus Christ of Latter-day Saints - Translation Services](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-WorkHistory#LDSChurch01)
-- [Microsoft Contracts (Multiple)](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-WorkHistory#Microsoft)
-- [Carey And Associates](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-WorkHistory#CareyAndAssoc)
-- [Kumusoft](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-WorkHistory#Kumusoft)
+- [Church of Jesus Christ of Latter-day Saints](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-WorkHistory#user-content-ldschurch03)
+- [Academy Mortgage Corporation](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-WorkHistory#user-content-academymortgage)
+- [A-Game Empowerment](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-WorkHistory#user-content-agameempowerment)
+- [Church of Jesus Christ of Latter-day Saints - Translation Services](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-WorkHistory#user-content-ldschurch02)
+- [SwipeClock](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-WorkHistory#user-content-swipeclock)
+- [Church of Jesus Christ of Latter-day Saints - Translation Services](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-WorkHistory#user-content-ldschurch01)
+- [Microsoft Contracts (Multiple)](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-WorkHistory#user-content-microsoft)
+- [Carey And Associates](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-WorkHistory#user-content-careyandassoc)
+- [Kumusoft](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-WorkHistory#user-content-kumusoft)
 
 [Back to experience](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience)
 
@@ -91,7 +91,7 @@ automated validation, and practical developer tooling.
 - PowerShell / Bash / Dev Containers
 - GitHub Copilot / Codex / Claude Code
 
-[Read the architecture and delivery highlights](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#software-delivery).
+[Read the architecture and delivery highlights](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#user-content-software-delivery).
 
 <a name="EngineeringManager"></a>
 

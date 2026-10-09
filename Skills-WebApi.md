@@ -9,11 +9,11 @@ Engineering & Technology
 
 ## On this page
 
-- [Enterprise API Delivery and Integration](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-WebApi#enterprise-api-delivery)
-- [Defensive API Boundaries](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-WebApi#defensive-api-boundaries)
-- [RESTful Service Design](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-WebApi#restful-service-design)
-- [Serverless and Integration Direction](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-WebApi#serverless-and-integration-direction)
-- [Operational Thinking](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-WebApi#operational-thinking)
+- [Enterprise API Delivery and Integration](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-WebApi#user-content-enterprise-api-delivery)
+- [Defensive API Boundaries](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-WebApi#user-content-defensive-api-boundaries)
+- [RESTful Service Design](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-WebApi#user-content-restful-service-design)
+- [Serverless and Integration Direction](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-WebApi#user-content-serverless-and-integration-direction)
+- [Operational Thinking](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-WebApi#user-content-operational-thinking)
 
 <a name="enterprise-api-delivery"></a>
 
@@ -29,7 +29,7 @@ I wired OAuth and OpenID Connect (OIDC) into my starter application using Okta. 
 
 [Okta OAuth/OIDC integration](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Okta) · · [Zendesk integration](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Zendesk).
 
-[Explore my software delivery and systems integration](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#software-delivery).
+[Explore my software delivery and systems integration](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#user-content-software-delivery).
 
 <a name="defensive-api-boundaries"></a>
 
@@ -41,7 +41,7 @@ In the marketing-site starter, I implemented a same-origin API proxy between the
 
 This foundation makes integration contracts and failure behavior explicit. Unit, client, and browser tests accompany the starter, while the reusable QA framework supports API, browser, data, and container-backed validation across application boundaries.
 
-[Read about the marketing API boundary](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#marketing-website-foundation) and · [quality engineering](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#quality-engineering).
+[Read about the marketing API boundary](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#user-content-marketing-website-foundation) and · [quality engineering](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#user-content-quality-engineering).
 
 <a name="restful-service-design"></a>
 

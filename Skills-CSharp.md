@@ -9,12 +9,12 @@ Engineering & Technology
 
 ## On this page
 
-- [Production .NET and Full-Stack Delivery](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-CSharp#production-dotnet-delivery)
-- [Reusable .NET QA Framework](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-CSharp#reusable-dotnet-qa-framework)
-- [Modern .NET Solution Design](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-CSharp#modern-net-solution-design)
-- [Application Types and Platforms](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-CSharp#application-types-and-platforms)
-- [Architecture, Observability, and Maintainability](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-CSharp#architecture-observability-and-maintainability)
-- [Leadership Context](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-CSharp#leadership-context)
+- [Production .NET and Full-Stack Delivery](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-CSharp#user-content-production-dotnet-delivery)
+- [Reusable .NET QA Framework](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-CSharp#user-content-reusable-dotnet-qa-framework)
+- [Modern .NET Solution Design](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-CSharp#user-content-modern-net-solution-design)
+- [Application Types and Platforms](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-CSharp#user-content-application-types-and-platforms)
+- [Architecture, Observability, and Maintainability](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-CSharp#user-content-architecture-observability-and-maintainability)
+- [Leadership Context](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-CSharp#user-content-leadership-context)
 
 <a name="production-dotnet-delivery"></a>
 
@@ -28,7 +28,7 @@ My shared application foundations bring together .NET 10 ASP.NET Core APIs, Next
 
 As an ICS (Information Communication Services) employee of The Church of Jesus Christ of Latter-day Saints, I have a direct assignment supporting CES (Church Education Services) applications and services, including BYU-Pathway and Seminaries and Institutes. This work connects software delivery with the architectural needs of education systems.
 
-[Explore my architecture and production-delivery contributions](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#software-delivery).
+[Explore my architecture and production-delivery contributions](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#user-content-software-delivery).
 
 <a name="reusable-dotnet-qa-framework"></a>
 
@@ -40,7 +40,7 @@ I was the primary developer of a reusable .NET QA automation framework, carrying
 
 The framework integrates NUnit, Selenium, Playwright, reusable API clients and page models, diagnostic capture, redaction, schema validation, and screenshot evidence. Isolated validation environments use controlled resource lifecycles, dynamic endpoints, API mocks, and OAuth/OIDC test flows.
 
-[Explore the framework and quality-engineering work](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#quality-engineering).
+[Explore the framework and quality-engineering work](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#user-content-quality-engineering).
 
 <a name="modern-net-solution-design"></a>
 

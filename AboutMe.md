@@ -87,8 +87,8 @@ I am a current Extra Class licensed amateur radio operator, KB7PPB.
 
 ## On this page
 
-- [Community](https://github.com/MCLifeLeader/ePortfolio/wiki/AboutMe#community)
-- [Social Media](https://github.com/MCLifeLeader/ePortfolio/wiki/AboutMe#connections)
+- [Community](https://github.com/MCLifeLeader/ePortfolio/wiki/AboutMe#user-content-community)
+- [Social Media](https://github.com/MCLifeLeader/ePortfolio/wiki/AboutMe#user-content-connections)
 
 ---
 

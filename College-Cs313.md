@@ -9,9 +9,9 @@ Coursework case study
 
 On this page
 
-- [CS 313 PHP Project 2017](https://github.com/MCLifeLeader/ePortfolio/wiki/College-Cs313#php-project)
-- [CS 313 Java](https://github.com/MCLifeLeader/ePortfolio/wiki/College-Cs313#java-project)
-- [CS 313 Team Project](https://github.com/MCLifeLeader/ePortfolio/wiki/College-Cs313#team-project)
+- [CS 313 PHP Project 2017](https://github.com/MCLifeLeader/ePortfolio/wiki/College-Cs313#user-content-php-project)
+- [CS 313 Java](https://github.com/MCLifeLeader/ePortfolio/wiki/College-Cs313#user-content-java-project)
+- [CS 313 Team Project](https://github.com/MCLifeLeader/ePortfolio/wiki/College-Cs313#user-content-team-project)
 
 [Back to coursework](https://github.com/MCLifeLeader/ePortfolio/wiki/College)
 

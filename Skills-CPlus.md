@@ -9,10 +9,10 @@ Engineering & Technology
 
 ## On this page
 
-- [CS235](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-CPlus#cs235)
-- [CS165](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-CPlus#cs165)
-- [GEDCOM SQL Database Import Process](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-CPlus#gedcom-sql-database-import-process)
-- [Misc Projects](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-CPlus#misc-projects)
+- [CS235](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-CPlus#user-content-cs235)
+- [CS165](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-CPlus#user-content-cs165)
+- [GEDCOM SQL Database Import Process](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-CPlus#user-content-gedcom-sql-database-import-process)
+- [Misc Projects](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-CPlus#user-content-misc-projects)
 
 My earlier C and C++ work established foundations in data structures, object-oriented programming, file processing, and relational data import. The projects below retain their original dates and scope.
 

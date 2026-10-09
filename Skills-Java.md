@@ -9,9 +9,9 @@ Engineering & Technology
 
 ## On this page
 
-- [AdverTran Media Client Controller](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Java#advertran-media-client-controller)
-- [CS246](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Java#cs246)
-- [CS313](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Java#cs313)
+- [AdverTran Media Client Controller](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Java#user-content-advertran-media-client-controller)
+- [CS246](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Java#user-content-cs246)
+- [CS313](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Java#user-content-cs313)
 
 My Java experience includes application integration with a .NET WSDL API and coursework in object-oriented development and project coordination. The examples below preserve that earlier experience.
 

@@ -12,7 +12,7 @@ Loan-origination customization through plugins, SDK development, and API integra
 
 [All projects](https://github.com/MCLifeLeader/ePortfolio/wiki/Projects) · [Public repositories](https://github.com/MCLifeLeader/ePortfolio/wiki/Git)
 
-[About Encompass](https://github.com/MCLifeLeader/ePortfolio/wiki/Projects-Encompass#section-1) · [Encompass Plugin Development](https://github.com/MCLifeLeader/ePortfolio/wiki/Projects-Encompass#section-2) · [Encompass SDK Development](https://github.com/MCLifeLeader/ePortfolio/wiki/Projects-Encompass#section-3) · [Encompass Platform Products and Services](https://github.com/MCLifeLeader/ePortfolio/wiki/Projects-Encompass#section-4)
+[About Encompass](https://github.com/MCLifeLeader/ePortfolio/wiki/Projects-Encompass#user-content-section-1) · [Encompass Plugin Development](https://github.com/MCLifeLeader/ePortfolio/wiki/Projects-Encompass#user-content-section-2) · [Encompass SDK Development](https://github.com/MCLifeLeader/ePortfolio/wiki/Projects-Encompass#user-content-section-3) · [Encompass Platform Products and Services](https://github.com/MCLifeLeader/ePortfolio/wiki/Projects-Encompass#user-content-section-4)
 
 <a name="section-1"></a>
 

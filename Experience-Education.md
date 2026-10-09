@@ -11,10 +11,10 @@ A personal learning path, from early exploration to a Software Engineering degre
 
 On this page
 
-- [Self-directed foundations](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-Education#EarlySelfDirected)
-- [BYU-Idaho](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-Education#BYUIdaho)
-- [Associate's degree](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-Education#Associates)
-- [Bachelor's degree](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-Education#SoftwareEngineering)
+- [Self-directed foundations](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-Education#user-content-earlyselfdirected)
+- [BYU-Idaho](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-Education#user-content-byuidaho)
+- [Associate's degree](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-Education#user-content-associates)
+- [Bachelor's degree](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-Education#user-content-softwareengineering)
 
 [Back to experience](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience)
 

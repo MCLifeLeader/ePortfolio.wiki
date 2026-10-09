@@ -9,7 +9,7 @@ Personal project / Blazor learning
 
 On this page
 
-- [Project story](https://github.com/MCLifeLeader/ePortfolio/wiki/Fun-SolarianLeague#project-story)
+- [Project story](https://github.com/MCLifeLeader/ePortfolio/wiki/Fun-SolarianLeague#user-content-project-story)
 
 [Back to personal projects](https://github.com/MCLifeLeader/ePortfolio/wiki/Fun)
 

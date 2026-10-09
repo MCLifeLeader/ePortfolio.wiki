@@ -17,7 +17,7 @@ This work is part of my broader experience developing API integrations and servi
 
 My integration approach emphasizes explicit contracts, clear responsibilities, validation, and diagnostic visibility so connected systems can be maintained and supported as they evolve.
 
-[Systems and API integration](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-SystemsIntegration) · · [API engineering](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-WebApi) · · [Delivered integration work](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#software-delivery)
+[Systems and API integration](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-SystemsIntegration) · · [API engineering](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-WebApi) · · [Delivered integration work](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#user-content-software-delivery)
 
 ## Skills
 

@@ -50,9 +50,9 @@ Evidence in practice
 
 ## Selected work
 
-I was the primary developer of a QA automation framework and authored enterprise QA modernization strategies bringing together repository-owned testing, shared QA platform capabilities, end-to-end validation, and objective release governance. [Read the quality engineering work](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#quality-engineering).
+I was the primary developer of a QA automation framework and authored enterprise QA modernization strategies bringing together repository-owned testing, shared QA platform capabilities, end-to-end validation, and objective release governance. [Read the quality engineering work](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#user-content-quality-engineering).
 
-I created C#/.NET and Node.js/React starter template projects and implemented internal-system, Zendesk, and API integrations and services. [Read the software delivery work](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#software-delivery).
+I created C#/.NET and Node.js/React starter template projects and implemented internal-system, Zendesk, and API integrations and services. [Read the software delivery work](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#user-content-software-delivery).
 
 ## Experience beyond a single role
 
@@ -68,7 +68,7 @@ My career, independent projects, education, entrepreneurship, and community inte
 
 - [LinkedIn](https://www.linkedin.com/in/michael-carey-13899627/)
 - [GitHub](https://github.com/MCLifeLeader)
-- [Social Media](https://github.com/MCLifeLeader/ePortfolio/wiki/AboutMe#connections)
+- [Social Media](https://github.com/MCLifeLeader/ePortfolio/wiki/AboutMe#user-content-connections)
 
 ---
 

@@ -11,10 +11,10 @@ Containerized development, application packaging, and repeatable validation envi
 
 ## On this page
 
-- [Development Environments](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Containers#development)
-- [Application Packaging](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Containers#packaging)
-- [Container-Backed Testing](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Containers#validation)
-- [Runtime and Resource Ownership](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Containers#lifecycle)
+- [Development Environments](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Containers#user-content-development)
+- [Application Packaging](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Containers#user-content-packaging)
+- [Container-Backed Testing](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Containers#user-content-validation)
+- [Runtime and Resource Ownership](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Containers#user-content-lifecycle)
 
 <a name="development"></a>
 

@@ -9,10 +9,10 @@ Engineering & Technology
 
 ## On this page
 
-- [SQL Server and Relational Design](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Database#sql-server-and-relational-design)
-- [Modern EF Core Based Development](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Database#modern-ef-core-based-development)
-- [Data Automation and Local Services](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Database#data-automation-and-local-services)
-- [Data Integration and Practical Problem Solving](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Database#data-integration-and-practical-problem-solving)
+- [SQL Server and Relational Design](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Database#user-content-sql-server-and-relational-design)
+- [Modern EF Core Based Development](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Database#user-content-modern-ef-core-based-development)
+- [Data Automation and Local Services](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Database#user-content-data-automation-and-local-services)
+- [Data Integration and Practical Problem Solving](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Database#user-content-data-integration-and-practical-problem-solving)
 
 <a name="sql-server-and-relational-design"></a>
 

@@ -11,13 +11,13 @@ AI engineering enablement, reusable authoring resources, and practical product i
 
 ## On this page
 
-- [AI Strategy and Engineering Enablement](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-AI#EmploymentAI)
-- [Reusable AI Authoring Foundations](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-AI#reusable-ai-authoring-foundations)
-- [AI Product and Platform Work](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-AI#ai-product-and-platform-work)
-- [LLM, Voice, and Media Orchestration](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-AI#llm-voice-and-media-orchestration)
-- [Modern AI Stack Experience](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-AI#modern-ai-stack-experience)
-- [AI-Assisted Engineering Workflow](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-AI#ai-assisted-engineering-workflow)
-- [Practical AI Discipline](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-AI#practical-ai-discipline)
+- [AI Strategy and Engineering Enablement](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-AI#user-content-employmentai)
+- [Reusable AI Authoring Foundations](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-AI#user-content-reusable-ai-authoring-foundations)
+- [AI Product and Platform Work](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-AI#user-content-ai-product-and-platform-work)
+- [LLM, Voice, and Media Orchestration](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-AI#user-content-llm-voice-and-media-orchestration)
+- [Modern AI Stack Experience](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-AI#user-content-modern-ai-stack-experience)
+- [AI-Assisted Engineering Workflow](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-AI#user-content-ai-assisted-engineering-workflow)
+- [Practical AI Discipline](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-AI#user-content-practical-ai-discipline)
 
 <a name="EmploymentAI"></a>
 
@@ -30,7 +30,7 @@ and governance. I helped guide Software Factory adoption and served as the lead 
 and technical implementation within the Education AI strategy. My contributions included AI artifact review models,
 reuse and skills governance, and contributions to Foundry and Bedrock evaluations.
 
-[Explore my employment AI accomplishments](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#ai-engineering).
+[Explore my employment AI accomplishments](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#user-content-ai-engineering).
 The private product work below is a separate part of my technical experience.
 
 <a name="reusable-ai-authoring-foundations"></a>
@@ -45,7 +45,7 @@ AI and MCP participation ends at authoring. Tests execute through the existing .
 
 The developer toolbox also provides curated engineering instructions, roles, prompts, and skills through a canonical shared library, with synchronized GitHub Copilot, Codex, and Claude Code adapters. These reusable assets support engineering teams alongside the architecture, governance, and product work described here.
 
-[Explore the delivered QA authoring capabilities](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#quality-engineering) and · [the developer toolbox](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#developer-enablement). · [See the engineering enablement practices](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-DeveloperEnablement).
+[Explore the delivered QA authoring capabilities](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#user-content-quality-engineering) and · [the developer toolbox](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#user-content-developer-enablement). · [See the engineering enablement practices](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-DeveloperEnablement).
 
 <a name="ai-product-and-platform-work"></a>
 

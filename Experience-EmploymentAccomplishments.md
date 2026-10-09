@@ -9,15 +9,15 @@ Portfolio architecture & engineering
 
 On this page
 
-- [Software Delivery and Systems Integration](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#software-delivery)
-- [Quality Engineering and Automation](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#quality-engineering)
-- [Developer Toolbox and Engineering Enablement](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#developer-enablement)
-- [AI-Assisted Engineering and Software Factory](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#ai-engineering)
-- [Enterprise AI Architecture and Reuse](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#enterprise-ai)
-- [Portfolio Architecture and Engineering Governance](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#portfolio-governance)
-- [Security and Technology Onboarding](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#security)
-- [Application Hosting Transition Planning and Security Remediation](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#hosting-transition)
-- [Cloud, DevOps, and Platform Engineering](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#cloud-devops)
+- [Software Delivery and Systems Integration](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#user-content-software-delivery)
+- [Quality Engineering and Automation](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#user-content-quality-engineering)
+- [Developer Toolbox and Engineering Enablement](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#user-content-developer-enablement)
+- [AI-Assisted Engineering and Software Factory](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#user-content-ai-engineering)
+- [Enterprise AI Architecture and Reuse](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#user-content-enterprise-ai)
+- [Portfolio Architecture and Engineering Governance](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#user-content-portfolio-governance)
+- [Security and Technology Onboarding](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#user-content-security)
+- [Application Hosting Transition Planning and Security Remediation](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#user-content-hosting-transition)
+- [Cloud, DevOps, and Platform Engineering](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#user-content-cloud-devops)
 
 [Back to experience](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience)
 

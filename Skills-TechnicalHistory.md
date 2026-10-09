@@ -9,12 +9,12 @@ Engineering history
 
 ## On this page
 
-- [Technical Experience](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-TechnicalHistory#portfolio-experience)
-- [Historical Technical and Personal Record](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-TechnicalHistory#historical-record)
-- [Earlier qualifications summary](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-TechnicalHistory#qualifications)
-- [Recorded technical experience](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-TechnicalHistory#technical-record)
-- [Earlier employment details](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-TechnicalHistory#employment-details)
-- [Personal achievements and development](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-TechnicalHistory#achievements)
+- [Technical Experience](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-TechnicalHistory#user-content-portfolio-experience)
+- [Historical Technical and Personal Record](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-TechnicalHistory#user-content-historical-record)
+- [Earlier qualifications summary](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-TechnicalHistory#user-content-qualifications)
+- [Recorded technical experience](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-TechnicalHistory#user-content-technical-record)
+- [Earlier employment details](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-TechnicalHistory#user-content-employment-details)
+- [Personal achievements and development](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-TechnicalHistory#user-content-achievements)
 
 These recorded durations and proficiency descriptions preserve the earlier portfolio snapshot. They have not been increased or reassessed. Explore [engineering and quality assurance](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Technologies) for the wider context.
 

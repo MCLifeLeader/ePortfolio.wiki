@@ -11,10 +11,10 @@ Reusable applications, tooling, and guidance that support consistent product dev
 
 ## On this page
 
-- [Application Foundations](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-DeveloperEnablement#application-foundations)
-- [Developer Toolbox](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-DeveloperEnablement#developer-toolbox)
-- [Portable AI Engineering Guidance](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-DeveloperEnablement#ai-guidance)
-- [Architecture and Adoption](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-DeveloperEnablement#adoption)
+- [Application Foundations](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-DeveloperEnablement#user-content-application-foundations)
+- [Developer Toolbox](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-DeveloperEnablement#user-content-developer-toolbox)
+- [Portable AI Engineering Guidance](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-DeveloperEnablement#user-content-ai-guidance)
+- [Architecture and Adoption](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-DeveloperEnablement#user-content-adoption)
 
 <a name="application-foundations"></a>
 
@@ -54,7 +54,7 @@ I combine that guidance with human review, testing, verification, and clear owne
 
 I provide technology reviews that support approval for adoption and implementation. My broader work includes standards, automation scaffolding, reusable QA templates, training, and practical guidance for engineering teams.
 
-[Docker and Podman](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Containers) · · [AI engineering](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-AI) · · [Developer toolbox accomplishments](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#developer-enablement)
+[Docker and Podman](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Containers) · · [AI engineering](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-AI) · · [Developer toolbox accomplishments](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#user-content-developer-enablement)
 
 ## Skills and technologies
 

@@ -9,16 +9,16 @@ Leadership & Mentoring
 
 ## On this page
 
-- [Sr. Software Architect (Portfolio Architect)](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Leadership#SwEngArch)
-- [Engineering Manager](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Leadership#EngMgr)
-- [Quality Assurance Lead / Manager](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Leadership#QAManager)
-- [DevOps Manager](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Leadership#DevOpsManager)
-- [Dev Manager](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Leadership#DevManager)
-- [Scrum Master](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Leadership#ScrumMaster)
-- [Development Lead](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Leadership#DevLead)
-- [Two Year Service Mission](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Leadership#TwoYearMission)
-- [Personality and Leadership Profile](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Leadership#PersonalityProfile)
-- [My Book List](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Leadership#Books)
+- [Sr. Software Architect (Portfolio Architect)](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Leadership#user-content-swengarch)
+- [Engineering Manager](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Leadership#user-content-engmgr)
+- [Quality Assurance Lead / Manager](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Leadership#user-content-qamanager)
+- [DevOps Manager](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Leadership#user-content-devopsmanager)
+- [Dev Manager](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Leadership#user-content-devmanager)
+- [Scrum Master](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Leadership#user-content-scrummaster)
+- [Development Lead](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Leadership#user-content-devlead)
+- [Two Year Service Mission](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Leadership#user-content-twoyearmission)
+- [Personality and Leadership Profile](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Leadership#user-content-personalityprofile)
+- [My Book List](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Leadership#user-content-books)
 
 This page highlights my learning and personal development path for my self-directed education into leadership. I certainly don't know it all, however, I have
 a strong desire to be the best leader and mentor I can where ever I am at. Leadership and I mean real leadership is something earned over years of hard work
@@ -50,12 +50,12 @@ give engineering teams practical foundations they can review and adapt to their 
 I also provide technology reviews for adoption and implementation approval, alongside API and system
 integration work. This connects architectural direction with implementation experience and the standards
 teams use in their daily work.
-[Read my architecture and delivery highlights](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#software-delivery).
+[Read my architecture and delivery highlights](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#user-content-software-delivery).
 
 My contributions include portfolio quality strategy, engineering AI enablement, and participation in the
 Portfolio Architecture & Engineering Council. I connect architecture, engineering, QA, product leadership,
 governance, and security through standards, frameworks, training, and roadmaps.
-[Explore my portfolio architecture and governance accomplishments](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#portfolio-governance).
+[Explore my portfolio architecture and governance accomplishments](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#user-content-portfolio-governance).
 
 <a name="EngMgr"></a>
 
