@@ -50,7 +50,7 @@ Recorded portfolio experience and proficiency descriptions
 
 This supporting record preserves details from my earlier résumé. Its document metadata is dated August 30, 2022. Durations and qualifications below are historical snapshots and have not been recalculated.
 
-For the current chronology, see my [work history](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-WorkHistory) and · [education](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-Education). I graduated with my Software Engineering bachelor's degree in 2020. My Engineering Manager role ran from February 2021 to February 2026; I became Sr. Software Architect (Portfolio Architect) in February 2026.
+For the current chronology, see my [work history](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-WorkHistory) and [education](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-Education). I graduated with my Software Engineering bachelor's degree in 2020. My Engineering Manager role ran from February 2021 to February 2026; I became Sr. Software Architect (Portfolio Architect) in February 2026.
 
 <a name="qualifications"></a>
 
@@ -127,7 +127,7 @@ The historical Engineering Manager record described mentoring, guiding, and supp
 
 The earlier education record included an Associate's degree in General Studies, earned December 2012 at Brigham Young University–Idaho in Rexburg, Idaho, with study beginning June 2003. My online education record reflects the subsequently confirmed 2020 bachelor's graduation.
 
-[Ham Radio Go-Kit](https://github.com/MCLifeLeader/ePortfolio/wiki/Fun-HamRadioVHFGoKit) · · [Leadership development and reading](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Leadership) · · [Explore the full portfolio](https://github.com/MCLifeLeader/ePortfolio/wiki/Explore)
+[Ham Radio Go-Kit](https://github.com/MCLifeLeader/ePortfolio/wiki/Fun-HamRadioVHFGoKit) · [Leadership development and reading](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Leadership) · [Explore the full portfolio](https://github.com/MCLifeLeader/ePortfolio/wiki/Explore)
 
 ---
 

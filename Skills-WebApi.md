@@ -27,7 +27,7 @@ The shared application foundations I built use .NET 10 ASP.NET Core APIs with la
 
 I wired OAuth and OpenID Connect (OIDC) into my starter application using Okta. The QA framework I primarily developed includes isolated OAuth/OIDC validation flows, API mocks, schema validation, reusable test clients, and controlled resource lifecycles.
 
-[Okta OAuth/OIDC integration](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Okta) · · [Zendesk integration](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Zendesk).
+[Okta OAuth/OIDC integration](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Okta) · [Zendesk integration](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Zendesk).
 
 [Explore my software delivery and systems integration](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#user-content-software-delivery).
 
@@ -41,7 +41,7 @@ In the marketing-site starter, I implemented a same-origin API proxy between the
 
 This foundation makes integration contracts and failure behavior explicit. Unit, client, and browser tests accompany the starter, while the reusable QA framework supports API, browser, data, and container-backed validation across application boundaries.
 
-[Read about the marketing API boundary](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#user-content-marketing-website-foundation) and · [quality engineering](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#user-content-quality-engineering).
+[Read about the marketing API boundary](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#user-content-marketing-website-foundation) and [quality engineering](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#user-content-quality-engineering).
 
 <a name="restful-service-design"></a>
 

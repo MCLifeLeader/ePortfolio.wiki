@@ -87,13 +87,13 @@ Model Context Protocol SDK, Zod validation, Docker packaging, and structured ope
 
 My GitHub history also reflects a long technical runway across multiple languages and eras of development. Public repositories
 such as [MiscProjects](https://github.com/MCLifeLeader/MiscProjects),
-· [CS165](https://github.com/MCLifeLeader/CS165), and
-· [CS235](https://github.com/MCLifeLeader/CS235) show earlier C and C++ work and
-data structures foundations. Java work is visible in · [CS246](https://github.com/MCLifeLeader/CS246)
-and · [cs313java](https://github.com/MCLifeLeader/cs313java). Web fundamentals and
-front-end growth are represented by · [Cit261](https://github.com/MCLifeLeader/Cit261),
-· [CIT261Team](https://github.com/MCLifeLeader/CIT261Team), and
-· [cs313php](https://github.com/MCLifeLeader/cs313php).
+[CS165](https://github.com/MCLifeLeader/CS165), and
+[CS235](https://github.com/MCLifeLeader/CS235) show earlier C and C++ work and
+data structures foundations. Java work is visible in [CS246](https://github.com/MCLifeLeader/CS246)
+and [cs313java](https://github.com/MCLifeLeader/cs313java). Web fundamentals and
+front-end growth are represented by [Cit261](https://github.com/MCLifeLeader/Cit261),
+[CIT261Team](https://github.com/MCLifeLeader/CIT261Team), and
+[cs313php](https://github.com/MCLifeLeader/cs313php).
 
 <a name="career-alignment"></a>
 

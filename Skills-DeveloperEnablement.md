@@ -54,7 +54,7 @@ I combine that guidance with human review, testing, verification, and clear owne
 
 I provide technology reviews that support approval for adoption and implementation. My broader work includes standards, automation scaffolding, reusable QA templates, training, and practical guidance for engineering teams.
 
-[Docker and Podman](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Containers) · · [AI engineering](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-AI) · · [Developer toolbox accomplishments](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#user-content-developer-enablement)
+[Docker and Podman](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Containers) · [AI engineering](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-AI) · [Developer toolbox accomplishments](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#user-content-developer-enablement)
 
 ## Skills and technologies
 

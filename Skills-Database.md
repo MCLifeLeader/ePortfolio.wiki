@@ -48,7 +48,7 @@ The developer toolbox provides local SQL Server and PostgreSQL services, Redis c
 and Cosmos DB and DynamoDB emulators. My established database experience remains centered on SQL Server and relational data integration.
 
 [Explore container-backed environments](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Containers) and
-· [systems integration and student-system experience](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-SystemsIntegration).
+[systems integration and student-system experience](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-SystemsIntegration).
 
 <a name="data-integration-and-practical-problem-solving"></a>
 

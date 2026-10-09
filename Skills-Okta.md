@@ -15,7 +15,7 @@ I wired OAuth and OpenID Connect (OIDC) into my starter application using Okta. 
 
 My identity experience sits alongside full-stack application delivery, API engineering, and reusable starter architecture. I consider identity boundaries as part of the wider application's integration and security design.
 
-[.NET application engineering](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-CSharp) · · [API engineering](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-WebApi) · · [Systems integration](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-SystemsIntegration)
+[.NET application engineering](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-CSharp) · [API engineering](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-WebApi) · [Systems integration](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-SystemsIntegration)
 
 ## Skills
 

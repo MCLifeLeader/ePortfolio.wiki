@@ -217,8 +217,8 @@ including AWS adoption, Azure-to-AWS transitions, cloud governance, enterprise d
 and platform engineering modernization.
 
 [Explore my full work history](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-WorkHistory),
-· [leadership and mentoring](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Leadership), and
-· [AI engineering experience](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-AI).
+[leadership and mentoring](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Leadership), and
+[AI engineering experience](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-AI).
 
 ---
 

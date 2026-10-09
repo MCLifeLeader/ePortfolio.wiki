@@ -98,7 +98,7 @@ Risk management depends on strong documentation, transparent stakeholder communi
 
 ## Experience behind the approach
 
-[Employment accomplishments](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments) document my portfolio architecture, governance, quality engineering, AI, and modernization work. My · [work history](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-WorkHistory), · [leadership and mentoring](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Leadership), and · [engineering background](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Technologies) provide the broader context.
+[Employment accomplishments](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments) document my portfolio architecture, governance, quality engineering, AI, and modernization work. My [work history](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-WorkHistory), [leadership and mentoring](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Leadership), and [engineering background](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Technologies) provide the broader context.
 
 ---
 

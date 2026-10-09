@@ -39,7 +39,7 @@ Token-based light and dark themes and localization provide a reusable presentati
 
 My developer toolbox supports repeatable local work with Dev Containers, containerized services, cross-platform setup scripts, and portable AI engineering guidance. Runtime-only, non-root container packaging and delivery templates accompany the application foundations.
 
-[Explore the marketing-site foundation](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#user-content-marketing-website-foundation) and · [developer enablement](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#user-content-developer-enablement).
+[Explore the marketing-site foundation](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#user-content-marketing-website-foundation) and [developer enablement](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#user-content-developer-enablement).
 
 <a name="asp-net-web-development"></a>
 

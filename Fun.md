@@ -15,7 +15,7 @@ Personal projects & community
 
 These pages preserve the learning, gaming, radio, literary, and technical interests behind my personal projects. My Extra Class amateur radio license is current.
 
-[About me](https://github.com/MCLifeLeader/ePortfolio/wiki/AboutMe) · · [Tribute](https://github.com/MCLifeLeader/ePortfolio/wiki/Tribute) · · [Personal achievements and earlier technical experience](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-TechnicalHistory#user-content-achievements) · · [Full portfolio directory](https://github.com/MCLifeLeader/ePortfolio/wiki/Explore)
+[About me](https://github.com/MCLifeLeader/ePortfolio/wiki/AboutMe) · [Tribute](https://github.com/MCLifeLeader/ePortfolio/wiki/Tribute) · [Personal achievements and earlier technical experience](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-TechnicalHistory#user-content-achievements) · [Full portfolio directory](https://github.com/MCLifeLeader/ePortfolio/wiki/Explore)
 
 ## Solarian League Site
 

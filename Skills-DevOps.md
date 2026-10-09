@@ -27,7 +27,7 @@ I developed a shared developer toolbox with Dev Containers, Docker/Podman Compos
 - The toolbox brings together curated engineering instructions, roles, prompts, and skills, with synchronized adapters for GitHub Copilot, Codex, and Claude Code.
 - For the QA platform, package delivery separates build, contract validation, container acceptance, and publication. Downstream validation checks the producing build and artifact hashes before using the binaries.
 
-These delivered resources complement my pipeline implementation and release-management experience below. Delivery templates provide reusable starting points; downstream configuration and validation remain part of adoption. [Read the developer enablement accomplishments](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#user-content-developer-enablement), · [engineering enablement practices](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-DeveloperEnablement), and · [Docker and Podman architecture](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Containers).
+These delivered resources complement my pipeline implementation and release-management experience below. Delivery templates provide reusable starting points; downstream configuration and validation remain part of adoption. [Read the developer enablement accomplishments](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#user-content-developer-enablement), [engineering enablement practices](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-DeveloperEnablement), and [Docker and Podman architecture](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Containers).
 
 <a name="administrative-experience"></a>
 

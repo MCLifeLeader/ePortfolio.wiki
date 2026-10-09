@@ -45,7 +45,7 @@ AI and MCP participation ends at authoring. Tests execute through the existing .
 
 The developer toolbox also provides curated engineering instructions, roles, prompts, and skills through a canonical shared library, with synchronized GitHub Copilot, Codex, and Claude Code adapters. These reusable assets support engineering teams alongside the architecture, governance, and product work described here.
 
-[Explore the delivered QA authoring capabilities](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#user-content-quality-engineering) and · [the developer toolbox](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#user-content-developer-enablement). · [See the engineering enablement practices](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-DeveloperEnablement).
+[Explore the delivered QA authoring capabilities](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#user-content-quality-engineering) and [the developer toolbox](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#user-content-developer-enablement). [See the engineering enablement practices](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-DeveloperEnablement).
 
 <a name="ai-product-and-platform-work"></a>
 

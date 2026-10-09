@@ -15,7 +15,7 @@ Capabilities
 
 My background connects quality assurance, full stack software development, engineering management, architecture governance, and portfolio architecture. The detailed pages retain my technical history, proficiency distinctions, leadership development, and practical AI work.
 
-[Architecture & Governance](https://github.com/MCLifeLeader/ePortfolio/wiki/Architecture) · · [Recorded technical experience](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-TechnicalHistory) · · [Repository descriptions](https://github.com/MCLifeLeader/ePortfolio/wiki/Git)
+[Architecture & Governance](https://github.com/MCLifeLeader/ePortfolio/wiki/Architecture) · [Recorded technical experience](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-TechnicalHistory) · [Repository descriptions](https://github.com/MCLifeLeader/ePortfolio/wiki/Git)
 
 ## Technologies
 

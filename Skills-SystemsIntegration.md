@@ -58,7 +58,7 @@ As an ICS (Information Communication Services) employee of The Church of Jesus C
 
 My application starters demonstrate defensive API boundaries through same-origin proxying, payload validation, upstream restrictions, header filtering, payload limits, timeouts, safe errors, and trace correlation. My QA framework adds reusable API clients, schema validation, and diagnostic capture.
 
-[API engineering](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-WebApi) · · [Data integration](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Database) · · [Delivered integrations](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#user-content-software-delivery)
+[API engineering](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-WebApi) · [Data integration](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-Database) · [Delivered integrations](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments#user-content-software-delivery)
 
 ## Skills and technologies
 

@@ -54,7 +54,7 @@ The framework's validation environments bring together applications, data servic
 
 My tooling supports Docker/Podman runtime selection, guarded startup and teardown, and shared services with defined ownership. Test-owned resources can remain isolated while ready shared development services are reused where appropriate.
 
-[Developer enablement](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-DeveloperEnablement) · · [QA framework development](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-QA) · · [Delivery and DevOps](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-DevOps)
+[Developer enablement](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-DeveloperEnablement) · [QA framework development](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-QA) · [Delivery and DevOps](https://github.com/MCLifeLeader/ePortfolio/wiki/Skills-DevOps)
 
 ## Skills and technologies
 

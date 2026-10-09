@@ -15,7 +15,7 @@ Professional experience
 
 I serve as Sr. Software Architect (Portfolio Architect), February 2026–present, following my Engineering Manager role from February 2021 to February 2026. Explore the current work and the historical chronology below.
 
-[Employment accomplishments](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments) · · [Architecture & Governance](https://github.com/MCLifeLeader/ePortfolio/wiki/Architecture)
+[Employment accomplishments](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments) · [Architecture & Governance](https://github.com/MCLifeLeader/ePortfolio/wiki/Architecture)
 
 ## About Me
 
