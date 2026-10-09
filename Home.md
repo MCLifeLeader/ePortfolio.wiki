@@ -14,7 +14,7 @@ My foundation spans quality assurance, software development, and engineering man
 
 [Architecture & Governance](https://github.com/MCLifeLeader/ePortfolio/wiki/Architecture) · [Employment Accomplishments](https://github.com/MCLifeLeader/ePortfolio/wiki/Experience-EmploymentAccomplishments)
 
-![Michael B. Carey](https://raw.githubusercontent.com/wiki/MCLifeLeader/ePortfolio/assets/content/images/Michael_Carey_Large.jpg)
+![Michael B. Carey](https://raw.githubusercontent.com/wiki/MCLifeLeader/ePortfolio/assets/content/images/fbMichael_B_Carey.jpg)
 
 How I work
 

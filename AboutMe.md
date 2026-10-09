@@ -9,7 +9,7 @@ The person behind the work
 
 Engineering, leadership, entrepreneurship, and community.
 
-![Michael B. Carey](https://raw.githubusercontent.com/wiki/MCLifeLeader/ePortfolio/assets/content/images/Michael_Carey_Large.jpg "Michael B. Carey")
+![Michael B. Carey](https://raw.githubusercontent.com/wiki/MCLifeLeader/ePortfolio/assets/content/images/fbMichael_B_Carey.jpg "Michael B. Carey")
 
 ## Architecture and engineering
 
